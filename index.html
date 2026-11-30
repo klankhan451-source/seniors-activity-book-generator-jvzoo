@@ -45,6 +45,10 @@
   .buybox .now { font-size: 40px; font-weight: 800; color: #D96B43; }
   .guarantee { max-width: 640px; margin: 18px auto 0; background: #f0fdf4; border: 1px solid #bbe7c6; border-radius: 12px; padding: 14px 18px; font-size: 15px; }
   .jvzoo-disclaimer { max-width: 880px; margin: 18px auto 0; text-align: left; font-size: 12.5px; line-height: 1.6; color: #888; }
+  .policies { max-width: 880px; margin: 18px auto 0; text-align: left; }
+  .policies details { border: 1px solid #d8e2d8; border-radius: 10px; padding: 12px 16px; margin: 10px 0; background: #fbfdfb; }
+  .policies summary { font-weight: 700; cursor: pointer; color: #1B2E26; font-size: 14.5px; }
+  .policies p { font-size: 13.5px; color: #4a5548; line-height: 1.55; }
   .sticky { position: sticky; bottom: 0; background: #1B2E26; color: #fff; padding: 10px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; z-index: 9; }
   .sticky .cta-btn { font-size: 16px; padding: 10px 22px; }
   footer { text-align: center; font-size: 13px; color: #777; padding: 26px 16px 34px; }
@@ -90,9 +94,9 @@
       <li><b>10 activity types in every book</b> — Word Search, Sudoku, Crossword, Word Scramble, Number Search, Mazes, Nostalgia Trivia, Finish-the-Phrase, Talk About It discussion pages and Picture Matching</li>
       <li><b>Every puzzle solver-checked</b> — Sudoku puzzles are proven to have exactly one solution, every maze is proven solvable, and every word search hides its words exactly where the answer key says. No broken puzzles, ever</li>
       <li><b>Nostalgia decade banks — 1950s, 60s, 70s &amp; 80s</b> — words, trivia and phrases drawn from the music, TV, films, prices and everyday life of each decade, with a <b>"Did You Know?" fact on every puzzle page</b></li>
-      <li><b>Truly large print — your choice of 20, 24 or 28pt</b> — big, high-contrast type that is genuinely easy on the eyes, on the puzzles, the instructions and the answer key alike</li>
-      <li><b>Easy mode</b> — gentler puzzles with fewer, shorter words and more generous grids, for relaxed, confidence-building books</li>
-      <li><b>Exact page counts — 50, 100 or 120+</b> — the book comes out at exactly the size you picked, cover to cover, so KDP page counts and printing costs never surprise you</li>
+      <li><b>Truly large print — your choice of 20, 24 or 28pt</b> — big, high-contrast type that is genuinely easy on the eyes, on the puzzles, the instructions and the answer key alike — and the clues, word lists and "Did You Know?" facts stay in generous large print too, never below 16pt</li>
+      <li><b>Easy mode</b> — gentler puzzles with more starting numbers in the sudoku, smaller, friendlier grids and fewer words per page, for relaxed, confidence-building books</li>
+      <li><b>Exact page counts — 50, 100 or 120</b> — the book comes out at exactly the size you picked, cover to cover, so KDP page counts and printing costs never surprise you</li>
       <li><b>7 beautiful cover designs</b> — Cozy Sunroom &amp; Botanical Garden, Retro Diner, Heritage Library, Coastal Porch, Farmhouse Quilt, Autumn Harvest and High-Contrast Bold, with designed front AND back covers added automatically</li>
       <li><b>Your photo on the cover</b> — upload any photo and it appears in a keepsake frame on the front and back covers; the book title, the recipient's name and the "Specially Created For" line are all editable</li>
       <li><b>KDP wrap-cover builder</b> — complete paperback wrap (front, spine and back) calculated from your exact page count, with a barcode-safe zone on the back</li>
@@ -108,7 +112,7 @@
     <div class="cols" style="margin-top:22px">
       <div class="card"><h3>🖼️ Covers that look like gifts</h3><p>Seven designed covers with a keepsake photo frame, an "Extra-Large Print" badge and a personal "Specially Created For" line — the kind of book families proudly give to parents and grandparents.</p></div>
       <div class="card"><h3>🎵 The decades they remember</h3><p>Pick the 1950s, 60s, 70s or 80s and the whole book fills with that era's words, trivia and memories — plus a "Did You Know?" fact on every puzzle page to spark conversation.</p></div>
-      <div class="card"><h3>🔠 Large print, honestly</h3><p>Choose 20, 24 or 28pt and the entire book — puzzles, instructions and answer key — is set in big, clear, high-contrast type. Easy mode keeps it gentle without ever feeling childish.</p></div>
+      <div class="card"><h3>🔠 Large print, honestly</h3><p>Choose 20, 24 or 28pt and the puzzles, instructions and answer key are set in big, clear, high-contrast type — and nothing else is squeezed small either: clues, word lists and facts all stay at 16pt or larger. Easy mode keeps it gentle without ever feeling childish.</p></div>
     </div>
   </div>
 </section>
@@ -117,9 +121,9 @@
   <div class="wrap">
     <h2>How it works</h2>
     <div class="grid steps">
-      <div class="card"><h3>Pick a decade &amp; size</h3><p>The Quick Start wizard asks three simple questions: a theme (Golden Mix or a favourite decade), a book size (50, 100 or 120+ pages) and a print size (20, 24 or 28pt).</p></div>
+      <div class="card"><h3>Pick a decade &amp; size</h3><p>The Quick Start wizard asks three simple questions: a theme (Golden Mix or a favourite decade), a book size (50, 100 or 120 pages) and a print size (20, 24 or 28pt).</p></div>
       <div class="card"><h3>Generate &amp; personalise</h3><p>One click builds the complete book — puzzles, facts, answer key and covers. Choose one of 7 cover designs, add a photo, the book's title and the name of the person it is created for.</p></div>
-      <div class="card"><h3>Print, gift — or sell</h3><p>Download the print-ready PDF (Letter or A4, colour or ink-saver) or the KDP wrap cover — print it, gift it, or list the book in your shop under the included commercial licence.</p></div>
+      <div class="card"><h3>Print, gift — or sell</h3><p>Save the print-ready PDF (Letter or A4, colour or ink-saver) or build the KDP wrap cover — then print it, gift it, or list the book in your shop under the included commercial licence.</p></div>
     </div>
   </div>
 </section>
@@ -152,11 +156,11 @@
     <div class="faq">
       <details><summary>How do I get the tool after buying?</summary><p>Instantly. After checkout, your delivery page shows your personal license code on screen. Open the private tool link, type your name + code once, and it stays unlocked on your device.</p></details>
       <details><summary>Can I really sell the books I make?</summary><p>Yes. Your purchase includes a commercial licence for the finished books you generate — sell them on Amazon KDP, Etsy, for client work or in your own shop. You may not resell or share the tool itself, its templates or your license code.</p></details>
-      <details><summary>Is the print really large?</summary><p>Yes — you choose 20, 24 or 28pt, and that size applies to the whole book: puzzle grids and word lists, instructions, the "Did You Know?" facts and the answer key. It is set in a clear, high-contrast style designed to be easy on the eyes.</p></details>
+      <details><summary>Is the print really large?</summary><p>Yes — you choose 20, 24 or 28pt. The puzzle grids, questions and the answer key are printed at the full size you choose, and the instructions, word lists, clues and "Did You Know?" facts are kept in generous large print too — never below 16pt at any setting. It is set in a clear, high-contrast style designed to be easy on the eyes.</p></details>
       <details><summary>Can I put someone's photo and name on the cover?</summary><p>Yes. Upload any photo and it appears in a keepsake frame on the front cover (and a smaller framed version on the back). The book title, the "Specially Created For" name and your publisher name are all editable — perfect for gifts.</p></details>
-      <details><summary>Can I publish the books on Amazon KDP?</summary><p>Yes. The KDP wrap-cover builder creates the complete paperback cover — front, spine and back — calculated from your exact page count, and the interior exports at exact page counts (50, 100 or 120+) in Letter or A4.</p></details>
+      <details><summary>Can I publish the books on Amazon KDP?</summary><p>Yes. The KDP wrap-cover builder creates the complete paperback cover — front, spine and back — calculated from your exact page count, and the interior exports at exact page counts (50, 100 or 120) in Letter or A4.</p></details>
       <details><summary>Do I need design skills or special software?</summary><p>No. The generator runs in your web browser on phone, tablet or computer, lays out every page for you, and adds the designed front and back covers automatically. Nothing to install.</p></details>
-      <details><summary>What if it is not for me?</summary><p>You are covered by a 7-day money-back guarantee (see below).</p></details>
+      <details><summary>What if it is not for me?</summary><p>You are covered by a 14-day money-back guarantee (see below).</p></details>
     </div>
   </div>
 </section>
@@ -172,7 +176,7 @@
       <a class="cta-btn" href="#">Get Instant Access — $27</a>
       <p class="small">Secure checkout via JVZoo · Instant delivery</p>
     </div>
-    <div class="guarantee"><strong>🛡️ 7-Day Money-Back Guarantee.</strong> Try Large-Print Seniors Activity Book Generator for a full 7 days and build your first complete large-print activity book. If it doesn't help you create beautiful, genuinely large-print nostalgia books faster — for your family or your shop — email us for a full refund — no questions, no hard feelings.</div>
+    <div class="guarantee"><strong>🛡️ 14-Day Money-Back Guarantee.</strong> Try Large-Print Seniors Activity Book Generator for a full 14 days and build your first complete large-print activity book. If it doesn't help you create beautiful, genuinely large-print nostalgia books faster — for your family or your shop — email us for a full refund — no questions, no hard feelings.</div>
     <p class="center small" style="margin-top:16px">Questions? Email <b>klankhan451@gmail.com</b> — a real human replies.</p>
     <p class="center" style="margin-top:10px">
       <!-- BUY_BUTTON_JVZOO -->
@@ -183,6 +187,14 @@
 
 <footer>
   Large-Print Seniors Activity Book Generator · A Songlap Deals product · This page contains no income claims — your results depend on your own work.
+  <div class="policies">
+    <details><summary>Privacy Policy</summary>
+      <p>Last updated: 2026. We respect your privacy. This page and the Large-Print Seniors Activity Book Generator tool collect only the information needed to deliver your purchase and provide support. Payment is processed securely by JVZoo and its payment partners; we never see or store your card details. The tool runs entirely in your web browser — the books you create, your titles, names and cover photos stay on your own device and are never uploaded to us. If you email us for support, we use your email address only to reply to you. We do not sell, rent or share your personal information with third parties for marketing. You may contact us at klankhan451@gmail.com at any time to ask what information we hold about you or to request its deletion.</p>
+    </details>
+    <details><summary>Support</summary>
+      <p>Need help? Email <b>klankhan451@gmail.com</b> and we will reply within 1–2 business days. Your purchase is covered by a 14-day money-back guarantee — if the tool is not for you, email us within 14 days of purchase for a full refund.</p>
+    </details>
+  </div>
   <div class="jvzoo-disclaimer">
     <p>Disclaimer: Please note that this product does not provide any guarantee of income or success. The results achieved by the product owner or any other individuals mentioned are not indicative of future success or earnings. This website is not affiliated with FaceBook or any of its associated entities. Once you navigate away from FaceBook, the responsibility for the content and its usage lies solely with the user. All content on this website, including but not limited to text, images, and multimedia, is protected by copyright law and the Digital Millennium Copyright Act. Unauthorized copying, duplication, modification, or theft, whether intentional or unintentional, is strictly prohibited. Violators will be prosecuted to the fullest extent of the law.</p>
     <p>We want to clarify that JVZoo serves as the retailer for the products featured on this site. JVZoo® is a registered trademark of BBC Systems Inc., a Florida corporation located at 1809 E. Broadway Street, Suite 125, Oviedo, FL 32765, USA, and is used with permission. The role of JVZoo as a retailer does not constitute an endorsement, approval, or review of these products or any claims, statements, or opinions used in their promotion.</p>
